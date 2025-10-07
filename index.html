@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500;1,600;1,700&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>uma viagem para um vulcao</title>
+</head>
+<body>
+    <main>
+       
+        <div class="passo ativo" id="passo-0">
+            <img src="img/vulcao-inicio.png" alt="Base do vulcão">
+            <p>Você chega à base de um vulcão ativo. A fumaça sobe e o calor é intenso. O que fará primeiro?</p>
+            <button class="btn-proximo" data-proximo="1">Subir pela trilha principal</button>
+            <button class="btn-proximo" data-proximo="2">Explorar uma caverna lateral</button>
+        </div>
+
+        <div class="passo" id="passo-1">
+            <img src="img/vulcao-trilha.png" alt="Trilha no vulcão">
+            <p>Pela trilha principal, você sente o chão tremer e vê a lava escorrendo pelas encostas. A vista é impressionante.</p>
+            <button class="btn-proximo" data-proximo="3">Chegar o mais perto possível da cratera</button>
+            <button class="btn-proximo" data-proximo="4">Seguir para um mirante seguro</button>
+        </div>
+
+        <div class="passo" id="passo-2">
+            <img src="img/vulcao-caverna.png" alt="Caverna vulcânica">
+            <p>Na caverna lateral, você encontra formações de rochas incríveis e inscrições antigas.</p>
+            <button class="btn-proximo" data-proximo="5">Investigar as inscrições</button>
+            <button class="btn-proximo" data-proximo="6">Seguir pela caverna até a saída</button>
+        </div>
+
+        <div class="passo" id="passo-3">
+            <img src="img/vulcao-cratera.png" alt="Cratera do vulcão">
+            <p>Você chega perto da cratera e vê a lava borbulhando. O calor é extremo, mas a adrenalina é incrível!</p>
+            <button class="btn-proximo" data-proximo="7">Tirar fotos e documentar a aventura</button>
+            <button class="btn-proximo" data-proximo="8">Recuar rapidamente para não se queimar</button>
+        </div>
+
+        <div class="passo" id="passo-4">
+            <img src="img/vulcao-mirante.png" alt="Mirante do vulcão">
+            <p>Do mirante seguro, você observa toda a extensão do vulcão e a beleza da lava fluindo pelas encostas.</p>
+            <button class="btn-proximo" data-proximo="7">Seguir explorando outras partes do vulcão</button>
+            <button class="btn-proximo" data-proximo="8">Voltar para a base</button>
+        </div>
+
+        <div class="passo" id="passo-5">
+            <img src="img/vulcao-inscricoes.png" alt="Inscrições na caverna">
+            <p>Você decifra as inscrições e descobre uma antiga lenda sobre o vulcão. Fascinante!</p>
+            <button class="btn-proximo" data-proximo="8">Sair da caverna</button>
+        </div>
+
+        <div class="passo" id="passo-6">
+            <img src="img/vulcao-caverna-saida.png" alt="Saída da caverna">
+            <p>Você sai da caverna e se depara com uma vista espetacular do vulcão e da floresta ao redor.</p>
+            <button class="btn-proximo" data-proximo="8">Voltar para a base do vulcão</button>
+        </div>
+
+        <div class="passo" id="passo-7">
+            <img src="img/vulcao-fotos.png" alt="Registrando a aventura">
+            <p>Você registra toda a aventura e volta para casa com fotos e histórias incríveis sobre o vulcão.</p>
+            <button class="btn-proximo" data-proximo="8">Voltar para a base</button>
+        </div>
+
+        <div class="passo" id="passo-8">
+            <img src="img/vulcao-volta-casa.png" alt="Voltando para casa">
+            <p>Fim da Sua aventura</p>
+        </div>
+
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
